@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Step 1: Name Input Screen -->
+        <div id="login-card" class="card">
+            <h2>Welcome to the Election</h2>
+            <p>Please enter your full name to proceed to the voting booth.</p>
+            <input type="text" id="voter-name" placeholder="Enter your name..." required>
+            <button id="start-btn">Proceed to Vote</button>
+            <p id="login-error" class="error-msg"></p>
+        </div>
+
+        <!-- Step 2: Voting Ballot Screen -->
+        <div id="voting-card" class="card hidden">
+            <h2>Cast Your Vote, <span id="display-voter-name"></span>!</h2>
+            <p class="instruction">Choose one option below. You can only vote once.</p>
+            
+            <div class="options-container">
+                <div class="option-box">
+                    <h3>Option A: JavaScript</h3>
+                    <button class="vote-btn" onclick="castVote('Option A')">Vote for A</button>
+                    <span class="vote-count" id="count-a">0 votes</span>
+                </div>
+
+                <div class="option-box">
+                    <h3>Option B: Python</h3>
+                    <button class="vote-btn" onclick="castVote('Option B')">Vote for B</button>
+                    <span class="vote-count" id="count-b">0 votes</span>
+                </div>
+            </div>
+            
+            <p id="confirmation-msg" class="success-msg"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

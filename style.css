@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #4a90e2;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+.options-container {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.option-box {
+    flex: 1;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.option-box h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.vote-btn {
+    background-color: #2ecc71;
+    margin-bottom: 10px;
+}
+
+.vote-btn:hover {
+    background-color: #27ae60;
+}
+
+.vote-count {
+    display: block;
+    font-weight: bold;
+    color: #555;
+}
+
+.error-msg {
+    color: #e74c3c;
+    margin-top: 10px;
+}
+
+.success-msg {
+    color: #27ae60;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none !important;
+}
